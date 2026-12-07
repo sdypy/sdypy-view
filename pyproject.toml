@@ -59,11 +59,15 @@ docs = [
     "pydata-sphinx-theme",
     "sphinx-copybutton>=0.5.2",
 ]
+test = [
+    "pytest",
+    "sdypy-view[qt]",
+]
 dev = [
     "sdypy-view[docs]",
+    "sdypy-view[test]",
     "twine",
     "wheel",
-    "pytest",
     "build",
     "flake8",
 ]
